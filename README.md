@@ -24,3 +24,8 @@
 ## University Of Mauritius
 
 1. [The Importance Of Fundamentals](./university_of_mauritius/computer_club_gdg_on_campus/)
+
+
+## Masjid La Caverne Vacoas - A.P.I
+
+1. [An Informal Reconstruction of Ibn Sina's Burhan Al-Siddiqin](./masjid_la_caverne_vacoas_api/12-26-essentiels_jeunesse/)
